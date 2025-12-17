@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "996587128999",
+    "project_id": "authentication-arhum",
+    "storage_bucket": "authentication-arhum.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:996587128999:android:430074b645617525897382",
+        "android_client_info": {
+          "package_name": "com.example.authentication"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAAzAl_um6vIPMjMH0Egs5X6A67hxJDYS0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
